@@ -5,4 +5,22 @@ A template consists of a an image that should be matched to the camera feed and 
 ## Making the probes template
 1. Install the probe card in the probe station at the desired location.
 2. Start chister and manually move the platform where the background is uniform.
-3. Save a picture of the camera feed. It should look as follows:
+3. Save a picture of the camera feed as _probes\_xxx.png_. It should look as follows:
+![probes image](http://i.imgur.com/5mvYn46.png)
+4. Repeat step 3 for different positions of the stage. This is useful for cancelling out noise in the background stage.
+5. Open the **FindProbesAvg** Jupyter notebook and edit the first entry to point to the image files you took earlier. The _xxx_ should be replaced by a wildcard *.
+6. Run the notebook and examine the output. Field 3 should show the averaged image.
+
+![averaged probes image](http://i.imgur.com/3koruPl.png)
+
+Field 4 shows the histogram of intensities in the image. A clear separation should be seen between the probe cards (black, low intensity) and the background (bright, high intensity). Pick an intensity cut that clearly separates the two.
+
+![http://i.imgur.com/UzxpXqC.png](probes intensity)
+
+Field 5 shows the result of applying the intensity cut (edit *thecut* in field1 and rerun if default does not work).
+
+![probes outline](http://i.imgur.com/tT9nYjP.png)
+
+7. Download the image (saved as _probestemplate.png_ in field 5) to disk and crop out a small area that will form the template. The final HCC probes image is the following.
+
+![probes template image](http://i.imgur.com/2cLVcLi.png)

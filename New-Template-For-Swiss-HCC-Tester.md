@@ -36,3 +36,18 @@ Field 5 shows the result of applying the intensity cut (edit *thecut* in field1 
 5. Crop out a corner of the chip that will form the template. The final HCC probes image is the following.
 
 ![chip template image](http://i.imgur.com/Xs1TJCy.png)
+
+## Adding the template
+1. Open _Preferences_ from the chister toolbar.
+2. Open the _Swiss HCC_ page.
+3. In the _Chip Template_ area, click "New" and give the template a new name.
+
+![swiss hcc settings page](http://i.imgur.com/G8dYwcT.png)
+
+4. Double click the "Probes Template" text and select the probes image prepared earlier.
+5. Double click the "Chip Template" text and select the chips image prepared earlier.
+6. Single click on each image to select reference points (one per image). A red point will appear for each reference point. The reference points will be aligned by chister. The final product will look similar to the following.
+
+![swiss hcc new template](http://i.imgur.com/Z6dHlWZ.png)
+
+7. Click _Save_ to save the template. The _Save_ button must be used for any changes to become valid.

@@ -2,7 +2,7 @@ The Swiss HCC tester uses templates to identify reference points on probe needle
 
 A template consists of a an image that should be matched to the camera feed and the position of the reference point in the image. A set of this is needed for both the chip and the probe needles. This tutorial demonstrates how to create such a template.
 
-## Making the probes template
+## Making the probes template image
 1. Install the probe card in the probe station at the desired location.
 2. Start chister and manually move the platform where the background is uniform.
 3. Save a picture of the camera feed as _probes\_xxx.png_. It should look as follows:
@@ -24,3 +24,15 @@ Field 5 shows the result of applying the intensity cut (edit *thecut* in field1 
 7. Download the image (saved as _probestemplate.png_ in field 5) to disk and crop out a small area that will form the template. The final HCC probes image is the following.
 
 ![probes template image](http://i.imgur.com/2cLVcLi.png)
+
+## Making the chip template image
+1. Load the chip into the probe station.
+2. Start chister and manually move the platform until the chip corner is in the center of the view and not obscured by the probe needles.
+3. Rotate the stage until the chip is aligned with the camera edge.
+4. Save a picture of the camera feed as _chip.png_. It should look as follows:
+
+![chip image](http://i.imgur.com/0oKToS1.png)
+
+5. Crop out a corner of the chip that will form the template. The final HCC probes image is the following.
+
+![chip template image](http://i.imgur.com/Xs1TJCy.png)
